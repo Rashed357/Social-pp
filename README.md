@@ -266,9 +266,6 @@ Built as a full-stack assessment project demonstrating:
 - Nested comment & reply system
 - Social follow/profile system
 - Security and performance best practices
-Save it!
-
-Now let's push everything to GitHub. Are you ready for that?
 
 ---
 
